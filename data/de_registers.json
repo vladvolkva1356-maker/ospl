@@ -1,0 +1,35 @@
+[
+ {"title": "Приветствие", "items": [
+  {"t": "Guten Tag", "ru": "добрый день", "r": "f"},
+  {"t": "Grüß Gott", "ru": "здравствуйте", "r": "f", "note": "Бавария и Австрия"},
+  {"t": "Hallo", "ru": "привет, здравствуйте", "r": "n"},
+  {"t": "Servus", "ru": "привет / пока", "r": "c", "note": "юг Германии, Австрия"},
+  {"t": "Hi", "ru": "привет", "r": "c"}]},
+ {"title": "Прощание", "items": [
+  {"t": "Auf Wiedersehen", "ru": "до свидания", "r": "f"},
+  {"t": "Auf Wiederhören", "ru": "до свидания (по телефону)", "r": "f"},
+  {"t": "Tschüss", "ru": "пока", "r": "n"},
+  {"t": "Bis später", "ru": "до скорого", "r": "n"},
+  {"t": "Ciao", "ru": "пока", "r": "c"},
+  {"t": "Mach's gut", "ru": "давай, всего хорошего", "r": "c", "note": "на «du»"}]},
+ {"title": "Спасибо и пожалуйста", "items": [
+  {"t": "Ich danke Ihnen vielmals", "ru": "премного вам благодарен", "r": "f"},
+  {"t": "Vielen Dank", "ru": "большое спасибо", "r": "n"},
+  {"t": "Danke dir", "ru": "спасибо тебе", "r": "c"},
+  {"t": "Gern geschehen", "ru": "не за что", "r": "n"},
+  {"t": "Kein Ding", "ru": "без проблем", "r": "c"}]},
+ {"title": "Переспросить", "items": [
+  {"t": "Könnten Sie das bitte wiederholen?", "ru": "не могли бы вы повторить?", "r": "f"},
+  {"t": "Wie bitte?", "ru": "простите, что?", "r": "n"},
+  {"t": "Was hast du gesagt?", "ru": "что ты сказал?", "r": "c", "note": "на «du»"},
+  {"t": "Hä?", "ru": "а?", "r": "c", "note": "с клиентами нельзя"}]},
+ {"title": "Извиниться", "items": [
+  {"t": "Ich bitte um Entschuldigung", "ru": "прошу прощения", "r": "f"},
+  {"t": "Es tut mir leid", "ru": "мне жаль", "r": "n"},
+  {"t": "Entschuldigung", "ru": "извините", "r": "n"},
+  {"t": "Sorry", "ru": "сорри", "r": "c"}]},
+ {"title": "Попросить подождать", "items": [
+  {"t": "Würden Sie sich bitte einen Augenblick gedulden?", "ru": "не могли бы вы минутку подождать?", "r": "f"},
+  {"t": "Einen Moment, bitte", "ru": "одну минуту, пожалуйста", "r": "n"},
+  {"t": "Warte mal kurz", "ru": "погоди чуть-чуть", "r": "c", "note": "на «du»"}]}
+]

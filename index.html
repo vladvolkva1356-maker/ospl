@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="graphite">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Deutsch + English</title>
+<meta name="theme-color" content="#16181d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Языки">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div id="lvl"></div>
+  <button class="icon" id="mute" aria-label="Звук">🔊</button>
+  <button class="icon" id="theme" aria-label="Сменить тему">🎨</button>
+  <button class="icon" data-go="settings" aria-label="Настройки">⚙️</button>
+</header>
+<div id="langs"><button data-lang="de">🇩🇪 Немецкий</button><button data-lang="en">🇬🇧 Английский</button></div>
+<div id="update" class="banner" hidden>Доступна новая версия <button class="btn small">Обновить</button></div>
+<main id="main"></main>
+<nav id="tabs">
+  <button data-go="home"><span>🏠</span>Главная</button>
+  <button data-go="train"><span>🧩</span>Тренажёры</button>
+  <button data-go="dict"><span>📖</span>Словарь</button>
+  <button data-go="progress"><span>📈</span>Прогресс</button>
+</nav>
+<button id="addbar">➕ В словарь</button>
+<div id="sheets"></div>
+<div id="toasts"></div>
+<script src="js/core.js"></script>
+<script src="js/cards.js"></script>
+<script src="js/learn.js"></script>
+<script src="js/dict.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+{
+ "genderRules": [
+  {"art": "die", "suffix": "ung", "text": "Слова на -ung — die: die Rechnung, die Lieferung."},
+  {"art": "die", "suffix": "heit", "text": "Слова на -heit — die: die Gesundheit."},
+  {"art": "die", "suffix": "keit", "text": "Слова на -keit — die: die Möglichkeit."},
+  {"art": "die", "suffix": "schaft", "text": "Слова на -schaft — die: die Mannschaft."},
+  {"art": "die", "suffix": "ion", "text": "Слова на -ion — почти всегда die: die Information."},
+  {"art": "die", "suffix": "tät", "text": "Слова на -tät — die: die Universität."},
+  {"art": "die", "suffix": "ei", "text": "Слова на -ei часто die: die Bäckerei (но das Ei)."},
+  {"art": "die", "suffix": "e", "text": "Большинство слов на -e — die: die Frage, die Miete (исключения: der Kunde, der Kollege, das Ende)."},
+  {"art": "das", "suffix": "chen", "text": "Уменьшительные на -chen — das: das Mädchen."},
+  {"art": "das", "suffix": "lein", "text": "Уменьшительные на -lein — das: das Fräulein."},
+  {"art": "das", "suffix": "ment", "text": "Слова на -ment часто das: das Medikament (но der Moment)."},
+  {"art": "das", "suffix": "um", "text": "Слова на -um часто das: das Datum, das Zentrum."},
+  {"art": "der", "suffix": "er", "text": "Профессии и деятели на -er — der: der Mieter, der Mitarbeiter."},
+  {"art": "der", "suffix": "ling", "text": "Слова на -ling — der: der Lehrling."},
+  {"art": "der", "suffix": "ismus", "text": "Слова на -ismus — der: der Tourismus."},
+  {"art": "der", "suffix": "ant", "text": "Люди на -ant, -ent, -ist — der: der Praktikant (и n-Deklination)."}
+ ],
+ "nDeklRule": "n-Deklination: мужские слова вроде Kunde, Kollege, Nachbar, Student, Mensch, Herr получают -(e)n во всех падежах, кроме Nominativ единственного числа.",
+ "nDekl": [
+  {"sentence": "Ich rufe den ___ morgen an.", "ru": "Я позвоню клиенту завтра.", "answer": "Kunden", "options": ["Kunden", "Kunde", "Kundes"]},
+  {"sentence": "Der ___ wartet in der Leitung.", "ru": "Клиент ждёт на линии.", "answer": "Kunde", "options": ["Kunde", "Kunden", "Kundes"]},
+  {"sentence": "Ich helfe meinem ___ gern.", "ru": "Я охотно помогаю своему коллеге.", "answer": "Kollegen", "options": ["Kollegen", "Kollege", "Kolleges"]},
+  {"sentence": "Kennen Sie meinen neuen ___?", "ru": "Вы знаете моего нового соседа?", "answer": "Nachbarn", "options": ["Nachbarn", "Nachbar", "Nachbars"]},
+  {"sentence": "Mein ___ ist sehr nett.", "ru": "Мой сосед очень милый.", "answer": "Nachbar", "options": ["Nachbar", "Nachbarn", "Nachbaren"]},
+  {"sentence": "Können Sie ___ Weber bitte etwas ausrichten?", "ru": "Не могли бы вы передать кое-что господину Веберу?", "answer": "Herrn", "options": ["Herrn", "Herr", "Herren"]},
+  {"sentence": "Guten Tag, ___ Weber!", "ru": "Добрый день, господин Вебер!", "answer": "Herr", "options": ["Herr", "Herrn", "Herren"]},
+  {"sentence": "Die Frage des ___ ist berechtigt.", "ru": "Вопрос клиента обоснован.", "answer": "Kunden", "options": ["Kunden", "Kundes", "Kunde"]},
+  {"sentence": "Ich spreche mit dem ___.", "ru": "Я разговариваю со студентом.", "answer": "Studenten", "options": ["Studenten", "Student", "Studentes"]},
+  {"sentence": "Wir suchen einen ___.", "ru": "Мы ищем практиканта.", "answer": "Praktikanten", "options": ["Praktikanten", "Praktikant", "Praktikants"]},
+  {"sentence": "Das ist kein schlechter ___.", "ru": "Это неплохой человек.", "answer": "Mensch", "options": ["Mensch", "Menschen", "Mensches"]},
+  {"sentence": "Er behandelt jeden ___ freundlich.", "ru": "Он дружелюбен с каждым человеком.", "answer": "Menschen", "options": ["Menschen", "Mensch", "Mensches"]},
+  {"sentence": "Der Brief ist für den ___.", "ru": "Письмо для пациента.", "answer": "Patienten", "options": ["Patienten", "Patient", "Patients"]},
+  {"sentence": "Ich gratuliere dem ___ zum Geburtstag.", "ru": "Я поздравляю мальчика с днём рождения.", "answer": "Jungen", "options": ["Jungen", "Junge", "Junges"]},
+  {"sentence": "Die Polizei sucht den ___.", "ru": "Полиция ищет свидетеля.", "answer": "Zeugen", "options": ["Zeugen", "Zeuge", "Zeuges"]},
+  {"sentence": "Wie ist Ihr ___?", "ru": "Как вас зовут? (Какое ваше имя?)", "answer": "Name", "options": ["Name", "Namen", "Names"]},
+  {"sentence": "Bitte buchstabieren Sie Ihren ___.", "ru": "Пожалуйста, произнесите ваше имя по буквам.", "answer": "Namen", "options": ["Namen", "Name", "Names"]}
+ ]
+}
